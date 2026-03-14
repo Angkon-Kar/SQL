@@ -1,0 +1,41 @@
+-- ============================================================
+-- Day 1 | File 1: What is SQL?
+-- ============================================================
+-- SQL = Structured Query Language
+-- It is THE language for working with relational databases.
+--
+-- There are 5 types of SQL commands:
+--
+-- 1. DDL (Data Definition Language)
+--    CREATE, ALTER, DROP, TRUNCATE
+--    → Define the STRUCTURE of your database
+--
+-- 2. DML (Data Manipulation Language)
+--    INSERT, UPDATE, DELETE
+--    → Manipulate the DATA inside tables
+--
+-- 3. DQL (Data Query Language)
+--    SELECT
+--    → Read/query data from tables
+--
+-- 4. DCL (Data Control Language)
+--    GRANT, REVOKE
+--    → Control who can access what
+--
+-- 5. TCL (Transaction Control Language)
+--    COMMIT, ROLLBACK, SAVEPOINT
+--    → Manage transactions (covered on Day 12)
+--
+-- ============================================================
+-- Popular Relational Database Systems:
+-- ● SQLite    — lightweight, file-based, great for learning
+-- ● PostgreSQL — powerful, open source, used in production
+-- ● MySQL     — very popular, used with web apps (WordPress etc.)
+-- ● SQL Server — Microsoft, used in enterprises
+-- ● Oracle    — enterprise, very feature-rich
+--
+-- This course uses SQLite syntax (compatible with most systems).
+-- ============================================================
+
+-- This file has no runnable SQL — it is a reference/notes file.
+-- Move on to 02_create_database.sql to write your first SQL!
